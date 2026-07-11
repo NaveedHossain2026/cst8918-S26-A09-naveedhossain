@@ -24,3 +24,8 @@ resource "azurerm_storage_account" "sa" {
   = "Standard"
   account_replication_type = "LRS"
 }
+
+variable    "test_fail"    {
+      type = string
+  default = "force-fail"
+}
